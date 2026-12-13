@@ -1,0 +1,22 @@
+[
+ {
+  "id": "indic-20261213T031911-0",
+  "model": "indic",
+  "service": "indic",
+  "handle": "batch_b73530133eda419a928bb265",
+  "keys": [
+   "e4b6c4c89fa69371674af1471b665e210f4aafe75a985ac99b9cd508044633a5",
+   "2fa82cd01223baf6310b15b8761d0ba9ad7c9762d3b6b1f78bd57c8e2e7e3003",
+   "04c54ef95f588c1443bec7626e0996b481f6583dad18875f37747276fe59017e"
+  ],
+  "files": [
+   "f_6e5dc5d1f7b7a053",
+   "f_cbd39045451b7f22"
+  ],
+  "sent_at": "2026-12-13T03:19:11.976543+00:00",
+  "state": "done",
+  "cost": 0.0512,
+  "closed_at": "2026-12-13T03:22:14.521237+00:00",
+  "answers": 3
+ }
+]
