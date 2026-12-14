@@ -8,9 +8,9 @@ Over 199 files (written by `docflow export`).
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
 | text | `unipdf:no_converter` | warning | 3 | 1.5% | 10 |
-| text | `core:text_broken_reph` | warning | 2 | 1.0% | 3 |
 | text | `core:text_by_ocr` | info | 3 | 1.5% | 3 |
-| text | `core:text_left` | info | 2 | 1.0% | 3 |
+| text | `core:text_broken_reph` | warning | 1 | 0.5% | 1 |
+| text | `core:text_left` | info | 1 | 0.5% | 1 |
 | text_check | `core:text_suspect` | info | 21 | 10.6% | 23 |
 | text_check | `core:text_suspect` | warning | 1 | 0.5% | 7 |
 | table_check | `core:table_total` | warning | 12 | 6.0% | 22 |

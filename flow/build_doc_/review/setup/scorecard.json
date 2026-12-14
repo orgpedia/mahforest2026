@@ -2,7 +2,7 @@
  "dept": "mahforest2026",
  "grs": 199,
  "set_aside": 0,
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "run": {
   "listed": 199,
   "to_read": 199,
@@ -10,6 +10,9 @@
   "set_aside": 0,
   "failed": 0,
   "excluded": 0,
+  "in_part": 0,
+  "unread_grs": 0,
+  "unread_pages": 0,
   "not_read": 0
  },
  "numbers": {
@@ -571,20 +574,6 @@
    "share": 1.5,
    "grs": 3
   },
-  "core:text_broken_reph": {
-   "step": "text",
-   "severity": "warning",
-   "issues": 3,
-   "share": 1.0,
-   "grs": 2
-  },
-  "core:text_left": {
-   "step": "text",
-   "severity": "info",
-   "issues": 3,
-   "share": 1.0,
-   "grs": 2
-  },
   "core:cell_spill": {
    "step": "table_check",
    "severity": "warning",
@@ -595,6 +584,20 @@
   "core:value_missing": {
    "step": "role_check",
    "severity": "warning",
+   "issues": 1,
+   "share": 0.5,
+   "grs": 1
+  },
+  "core:text_broken_reph": {
+   "step": "text",
+   "severity": "warning",
+   "issues": 1,
+   "share": 0.5,
+   "grs": 1
+  },
+  "core:text_left": {
+   "step": "text",
+   "severity": "info",
    "issues": 1,
    "share": 0.5,
    "grs": 1
